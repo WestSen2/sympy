@@ -1,0 +1,16 @@
+{
+  "displayName": "SymPy 符号数学",
+  "shortDescription": "使用 SymPy 进行精确符号数学计算",
+  "longDescription": "使用 SymPy 处理符号代数、微积分、方程求解、矩阵、数论、物理、代码生成和 LaTeX 输出。保持安全的解析边界，未经明确控制，绝不对不受信任的符号输入求值。",
+  "developerName": "K-Dense Inc.；Kimi 移植：WestSen2",
+  "tryPrompts": [
+    "为这个符号方程推导并用 SymPy 验证精确解。",
+    "符号化简这个表达式并生成数值函数，同时避免对不受信任的输入求值。"
+  ],
+  "skillOverrides": {
+    "sympy": {
+      "displayName": "SymPy 符号数学",
+      "description": "使用 SymPy 进行精确符号数学计算"
+    }
+  }
+}

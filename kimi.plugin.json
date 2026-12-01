@@ -1,0 +1,38 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "sympy",
+  "version": "0.1.0",
+  "description": "Solve symbolic algebra, calculus, equations, matrices, and mathematical expressions with exact SymPy workflows.",
+  "keywords": [
+    "SymPy",
+    "symbolic math",
+    "algebra",
+    "calculus",
+    "equation solving"
+  ],
+  "author": "K-Dense Inc.; Kimi port by WestSen2",
+  "license": "MIT",
+  "skillInstructions": "",
+  "interface": {
+    "displayName": "SymPy Symbolic Mathematics",
+    "shortDescription": "Perform exact symbolic mathematics with SymPy",
+    "longDescription": "Use SymPy for symbolic algebra, calculus, equation solving, matrices, number theory, physics, code generation, and LaTeX output. Preserve safe parsing boundaries and never evaluate untrusted symbolic input without explicit controls.",
+    "developerName": "K-Dense Inc.; Kimi port by WestSen2",
+    "websiteURL": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/sympy",
+    "iconUrl": "",
+    "category": "DEVELOPER",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Derive and check an exact SymPy solution for this symbolic equation.",
+      "Simplify this expression symbolically and generate a numerical function without evaluating untrusted input."
+    ],
+    "skillOverrides": {
+      "sympy": {
+        "displayName": "SymPy Symbolic Mathematics",
+        "description": "Perform exact symbolic mathematics with SymPy"
+      }
+    }
+  },
+  "skills": "./skills/"
+}
